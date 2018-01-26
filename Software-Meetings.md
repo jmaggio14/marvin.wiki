@@ -1,4 +1,4 @@
-### 20180125 Meeting Agenda
+### 20180126 Meeting Agenda
 - Determine License, file header
 - Discuss Directory & Module Structure
 - Discuss moving relevant code to individual Payload Submodules
