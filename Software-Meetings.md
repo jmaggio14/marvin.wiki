@@ -4,3 +4,4 @@
 - Discuss moving relevant code to individual Payload Submodules
 - Finalize UML and overall diagram for inclusion on the wiki
 - Discuss Docker Integration
+- Define Software Responsibilites
