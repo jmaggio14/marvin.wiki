@@ -1,3 +1,3 @@
 ## MARVIN Component Structure & UML
 
-![](https://marvindrone.slack.com/files/U8TTJB542/F8Z4V00GZ/marvin-uml.pdf)
+![](https://drive.google.com/open?id=1M1xBd1tMECEuU_JWqcPGyo1GRlijzErr)
