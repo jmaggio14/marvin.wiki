@@ -1,1 +1,2 @@
-- [Software Design]("Software Design.md")
+* [[Software Design]]:
+  - [[Software Meetings]]
